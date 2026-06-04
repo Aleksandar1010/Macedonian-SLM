@@ -1,0 +1,12 @@
+.env
+.idea/
+data/
+data_100/
+data_test/
+cv_results_gemini/
+cv_results_qwen/
+unsloth_compiled_cache/
+vezilka_finetuned/
+__pycache__/
+.venv/
+models/
